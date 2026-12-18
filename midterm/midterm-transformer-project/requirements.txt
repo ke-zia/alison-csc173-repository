@@ -1,0 +1,31 @@
+# FEVER claim verification with DistilBERT - Python dependencies
+# Python 3.13 (the notebooks report 3.13.16 on Google Colab, Tesla T4 GPU)
+#
+# Pinned versions are those printed by the saved outputs of notebooks 06 and 99,
+# except fsspec, which is pinned in notebook 00.
+# Unpinned packages are used by the notebooks, but their versions were never recorded.
+# The committed 2-epoch run (Run A in results.md) used transformers 5.22.1,
+# datasets 4.8.5 and scikit-learn 1.6.1 instead.
+
+# --- Model training and inference ---
+torch==2.14.1             # Colab reported the CUDA build 2.14.1+cu130
+transformers==5.22.2
+accelerate                # required by the Hugging Face Trainer
+
+# --- Data loading and processing ---
+datasets==5.0.1
+huggingface_hub           # lists and downloads FEVER files; hf:// paths
+fsspec==2025.12.0         # reads hf:// paths through pandas
+pandas==2.2.3
+pyarrow==23.0.1
+numpy==2.4.6
+requests                  # downloads the original FEVER files (notebook 02)
+
+# --- TF-IDF retrieval, baselines and metrics ---
+scikit-learn==1.9.1
+
+# --- Figures and system information ---
+matplotlib
+psutil
+
+# google.colab (Drive mounting) is built into Google Colab and is not on this list.
