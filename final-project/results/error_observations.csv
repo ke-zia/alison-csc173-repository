@@ -1,0 +1,7 @@
+question,evidence,figure,observation (write yours),possible cause / fix (write yours)
+Blur mistaken for darkness?,missed-BLR predicted as DRK: 1%,missed_vs_predicted.png,,
+Obstruction confused with framing?,missed-OBS predicted as FRM: 78%,missed_vs_predicted.png,,
+Multi-flaw photos harder?,"{'0 flaws': 0.635, '1 flaw': 0.445, '2 flaws': 0.418, '3+ flaws': 0.37}",error_by_n_flaws.csv,,
+Errors concentrated on borderline votes?,see error_vs_votes.csv (2-3 vote columns),error_vs_votes.png,,
+"Rare flaws (rotation, brightness) detected?","ROT FN=355, BRT FN=103",errors_FN_ROT.png,,
+Does Grad-CAM look at sensible regions?,see gradcam_examples.png,gradcam_examples.png,,

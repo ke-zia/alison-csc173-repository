@@ -1,0 +1,8 @@
+{
+  "model": "mobilenetv3_v2",
+  "chosen_by": "highest validation mAP",
+  "validation_mAP": {
+    "mobilenetv3": 0.6204,
+    "mobilenetv3_v2": 0.692
+  }
+}

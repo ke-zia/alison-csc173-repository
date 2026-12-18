@@ -1,0 +1,4 @@
+setup,test mAP,test macro-F1,flawed photos told KEEP,flawed photos,clearly flawed (>=4 votes) told KEEP,clearly flawed photos,good photos told RETAKE,good photos
+Before: original model + original thresholds,0.629718093117494,0.5954798392603236,490,4847,214,3136,1365,2903
+Original model + stabilised thresholds,0.629718093117494,0.5983131315406318,490,4847,214,3136,1365,2903
+After: v2 model + stabilised thresholds,0.6703191167836573,0.6385187244536562,609,4847,241,3136,1059,2903

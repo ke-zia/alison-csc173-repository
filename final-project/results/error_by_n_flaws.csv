@@ -1,0 +1,5 @@
+group,images,exact_match,avg_labels_missed
+0 flaws,2903,0.635,0.0
+1 flaw,2933,0.445,0.259
+2 flaws,1449,0.418,0.423
+3+ flaws,465,0.37,0.725

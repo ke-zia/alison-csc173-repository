@@ -1,0 +1,6 @@
+model,ms_per_image_cpu,file_MB
+A: Classical features + LR,16.7,0.0
+B: Small CNN (scratch),108.8,3.0
+MobileNetV3-Large,305.7,25.5
+EfficientNetB0,535.4,29.0
+"MobileNetV3-Large v2 (soft labels, sqrt weights, deeper fine-tuning)",310.8,32.6

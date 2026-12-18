@@ -1,0 +1,26 @@
+# Retake or Keep? - Python dependencies
+# Python 3.13 (the version used in the project's Colab runs)
+#
+# Installed together and tested with the app code from notebook 10:
+#   tensorflow 2.21.0, gradio 6.34.0, numpy 2.5.5, pandas 3.1.2, pillow 13.0.0
+
+# --- Application (notebook 10 + rok_common.py) ---
+tensorflow==2.21.0        # same version that trained and saved the model
+gradio>=6.0,<7            # web interface
+numpy>=2.1
+pandas>=2.2.3
+pillow>=11.0              # image loading and resizing
+matplotlib>=3.10          # photo grid in notebook 10's end-to-end test
+notebook>=7.0             # runs the .ipynb files outside Google Colab
+
+# Speech: the app calls the eSpeak NG program, which is NOT a pip package.
+#   Linux / Colab: sudo apt-get install espeak-ng   (notebook 10 does this on Colab)
+# pyttsx3 is the code's built-in fallback when eSpeak NG is not found.
+pyttsx3>=2.90; sys_platform != "linux"
+
+# --- Training, evaluation and error analysis only (notebooks 02, 04-09) ---
+# Not needed to run the app. Remove the "# " to install them.
+# scikit-learn>=1.6             # splits, logistic regression, metrics
+# joblib>=1.4                   # saves the classical model
+# opencv-python-headless>=4.10  # classical features, Grad-CAM resizing
+# tabulate>=0.9                 # results_summary.md tables
