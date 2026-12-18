@@ -155,7 +155,7 @@ All numbers are from the same 7,750 test photos.
 ![Validation PR-AUC during training](images/learning_curves_all.png)
 
 ### Demo
-[link here]
+[Retake or Keep Demo](https://youtu.be/X3c6AZmNT38)
 
 **How to use the app**
 1. Upload a photo or take one with the camera.
@@ -188,6 +188,12 @@ All numbers are from the same 7,750 test photos.
 - **Privacy:** users may photograph private items such as mail or medicine. With Colab and a public Gradio link, photos are sent to a remote server, so avoid sensitive photos in that setup. Speech is generated offline on the machine that runs the app.
 - **Misuse and over-trust:** KEEP means only that no listed problem was detected. It does not mean the photo is safe to rely on, for example for reading a medicine label.
 - **Accessibility claims:** no claim is made that the app helps blind users until it has been tested with them.
+
+## AI-Use Declaration
+I used generative AI tools in this project:
+
+- **ChatGPT:** helped me analyze the task and plan what to do.
+- **Claude:** helped me debug.
 
 ## Conclusion
 The project delivers a working prototype that detects six photo flaws, judges whether the photo is recognizable, and speaks its advice. The pretrained models clearly outperformed the simpler ones, and MobileNetV3-Large reached the best test mAP, 0.670. Future directions:
